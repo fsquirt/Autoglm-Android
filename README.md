@@ -5,7 +5,7 @@
 
 ## 环境准备
 
-1.安装Shizuku并启动shizuku服务
+1.安装 [Shizuku](https://shizuku.rikka.app/zh-hans/) 并启动Shizuku服务
 
 2.安装ADBKeyBorad [安装包](https://github.com/senzhk/ADBKeyBoard/blob/master/ADBKeyboard.apk) 并在 `设置-输入法` 或者 `设置-键盘列表` 中启用 `ADB Keyboard`
 
