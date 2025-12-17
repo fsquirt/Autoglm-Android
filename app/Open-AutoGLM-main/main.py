@@ -301,7 +301,7 @@ Examples:
     parser.add_argument(
         "--apikey",
         type=str,
-        default=os.getenv("PHONE_AGENT_API_KEY", "647db7048aca4189b68a386854c6e690.lolpUOV4Bk2hP8yM"),
+        default=os.getenv("PHONE_AGENT_API_KEY", ""),
         help="API key for model authentication",
     )
 
