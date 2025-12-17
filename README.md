@@ -19,6 +19,7 @@
 ## 快速上手
 
 你可以通过主页面输入指令开始让Autoglm操作你的手机，也可以在任意界面下拉通知栏并输入指令让Autoglm开始操作你的手机
+
 <img src="https://youke2.picui.cn/s1/2025/12/17/6942431e3e3c5.jpg" alt="在通知中调用Autoglm" width="50%" />
 
 ## 编译
