@@ -100,26 +100,6 @@ python -m wheel pack temp_wheel
 ```
 此时 `~/` 下就会有适用于chaquopy的 `jiter-0.12.0-cp312-cp312-android_24_arm64_v8a.whl`
 
-### 七嘴八舌
-我问ChatGPT说termux里的jiter能不能拿出来给chaquopy用的时候，ChatGPT信誓旦旦跟我说:
-```
-这个 wheel 的性质是：
-✅ pip 能 install
-✅ 不会触发重新编译
-❌ 99% 不能直接在 Chaquopy import 成功
-原因你已经知道了（ABI / Python runtime）。
-```
-
-我把jiter的so，file结果给ChatGPT看的时候他说
-```
-这个 jiter.cpython-312.so：
-✅ 确实是你“要的那种 Android ARM64 so”
-❌ 但它 不能 被 Chaquopy 用
-❌ 也不可能直接打成 none wheel
-原因不是“平台”，而是 Python ABI 与加载机制。
-```
-
-说的振振有词差点害得我去折腾半天，还好留了个心眼试了下
 
 ## license
 
